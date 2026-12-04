@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Cleanor: Image Compressor, Converter & Screenshots",
-  "version": "0.8.4",
-  "description": "Compress & convert images (HEIC, AVIF, WebP, PDF), take screenshots, and save every image on a page. On your device, private.",
+  "name": "Image Compressor & Converter: HEIC, WebP, AVIF, PDF",
+  "version": "0.8.6",
+  "description": "Compress and convert images: HEIC to JPG, JPG to WebP or AVIF, images to PDF. Resize and crop. On device, nothing uploaded.",
   "icons": {
     "16": "icons/icon-16.png",
     "32": "icons/icon-32.png",
