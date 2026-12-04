@@ -11,3 +11,13 @@ store-listing/*.zip
 
 # firebase debug log (local junk)
 firebase-debug.log
+
+# Secrets & signing keys / OS junk
+.env
+.env.local
+.env.*.local
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
